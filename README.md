@@ -1,1 +1,3 @@
 # Twitter-Sentiment-Analysis-Model
+
+Twitter Sentiment Analysis is the process of analyzing tweets to determine the underlying sentiment, classifying them as positive, negative, or neutral. In this project, pre-existing CSV datasets containing tweets and their labels are used to train and evaluate machine learning models. The process involves data preprocessing (cleaning text, removing stopwords, handling special characters), feature extraction (using techniques like TF-IDF or embeddings), and classification with models such as Logistic Regression. This analysis helps in understanding public opinion, monitoring trends, and gaining insights from social media data.
